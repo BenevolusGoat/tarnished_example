@@ -1,0 +1,20 @@
+<players root="gfx/characters/costumes/" portraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
+	<player name="?"
+		birthright="???" skin="character_technical.png" bonehearts="3" items="249"
+		nameimage="playername_technical.png"
+		portrait="playerportrait_technical.png"
+		skinColor="6"
+	/>
+	<player name="?" bSkinParent="?"
+		birthright="???" skin="character_technical_b.png" soulhearts="6" goldenhearts="3" items="414"
+		nameimage="playername_technical.png"
+		portrait="playerportrait_technical_b.png"
+		skinColor="6"
+	/>
+	<player name="​?" hideachievement="HIDE_MENU_?"
+		birthright="???" skin="character_technical_c.png" hp="6"
+		nameimage="playername_technical.png"
+		portrait="playerportrait_technical_c.png"
+		skinColor="6"
+	/>
+</players>

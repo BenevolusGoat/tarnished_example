@@ -1,0 +1,7 @@
+<achievements gfxroot="gfx/ui/achievement/">
+	<!-- This is what the player will actually see when you unlock the tarnished. -->
+	<achievement name="CHARACTER_?" text='You unlocked "?"' gfx="tarnished_achievement_character_technical.png" gfxback="tarnished_achpaper.png" />
+	<!-- The menu achievement must be "HIDE_MENU_" followed by the name of your character entered into the Epiphany API. You MUST have this achievement for your character whether or not it is unlockable.-->
+	<!-- Be sure to add the hidden attribute as this isn't an achievement meant to be seen -->
+	<achievement name="HIDE_MENU_?" hidden="true" />
+</achievements>
